@@ -1,0 +1,13 @@
+load data
+CHARACTERSET AL32UTF8
+infile 'data/cset.ChineseCharTest-unicode.dat'
+ "str '<EORD>'"
+truncate
+into table jkstill.chinese_char_test
+fields terminated by '<EOFD>'
+trailing nullcols
+(
+id ,
+txt  "DECODE(:txt, CHR(00), NULL, :txt)"
+)
+

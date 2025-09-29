@@ -1,0 +1,3 @@
+username:scott
+password:tiger
+database:myserver/orcl
